@@ -4,6 +4,7 @@
 
 - <b>Freak</b>
   - [Horror game created with for the potions and pixels "One-Button Contest".](https://ryder4.itch.io/freak)
+  - ![Alt FreakCover](Untitled-design-(12).png)
 - <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
   - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
 - <b>PowerShell</b>
