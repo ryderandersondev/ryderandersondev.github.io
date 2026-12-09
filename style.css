@@ -9,6 +9,6 @@ body {
 button {
   padding: 10px 18px;
   font-size: 16px;
-  cursor: pointer;
+  cursor: url("9XKzh01.svg"), pointer;
 }
 
