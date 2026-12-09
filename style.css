@@ -12,3 +12,7 @@ button {
   cursor: url("9XKzh01.svg"), pointer;
 }
 
+.center-text {
+    text-align: center;
+}
+
